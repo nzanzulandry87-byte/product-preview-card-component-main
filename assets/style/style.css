@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,700,0..100,0..1;1,9..144,700,0..100,0..1&display=swap');
+
+:root{
+    /* Primary colors */
+
+    --Green-500 : hsl(158, 36%, 37%);
+    --Green-700 : hsl(158, 42%, 18%);
+
+    /* Neutral colors */
+
+    --Black : hsl(212, 21%, 14%);
+    --Grey : hsl(228, 12%, 48%);
+    --Cream : hsl(30, 38%, 92%);
+    --White : hsl(0, 0%, 100%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body, html {
+    min-height: 100vh;
+}
+
+body{
+    min-height: 100%;
+    background-color: var(--Cream);
+}
+
+p{
+    color: var(--Grey);
+}
+
+.product-preview {
+    padding: 5% 10%;
+    display: flex;
+    justify-content: center;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 450px;
+    background-color: var(--White);
+    width: 60vw;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.lefth-top{
+    width: 50%;
+    border-radius: 1rem 0 0 1rem;
+    overflow: hidden;
+}
+
+.lefth-top img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 1rem 0  0 1rem;
+}
+
+.right-bottom{
+    width: 50%;
+    height: 100%;
+    padding: 1.5rem;
+}
+
+.right-bottom h4{
+    text-transform: uppercase;
+    font-weight: 400;
+    letter-spacing: 0.2rem;
+    font-size: 0.75rem;
+    color: var(--Grey);
+    padding-bottom: 1.25rem;
+}
+
+.right-bottom h2{
+    font-family: 'Fraunces', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    padding-bottom: 1.25rem;
+    color: var(--Black);
+}
+
+.price{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+}
+
+.price h3{
+    font-family: 'Fraunces', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--Green-500);
+}
+
+.price p{
+    margin: 0;
+    text-decoration: line-through;
+    color: var(--Grey);
+    align-self: center;
+}
+
+.addtocart{
+    padding: 1rem;
+    background-color: var(--Green-500);
+    border: none;
+    border-radius: 0.5rem;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.addtocart a{
+    text-decoration: none;
+    font-weight: 700;
+    color: var(--White);
+}
+
+.addtocart:hover{
+    background-color: var(--Green-700);
+}
+
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center; 
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%);
+    text-decoration: none; 
+}
+
+@media (max-width: 768px) {
+    .product-preview {
+        padding: 5% 5%;
+    }
+
+    .cards {
+        width: 90vw;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .lefth-top,
+    .right-bottom {
+        width: 100%;
+    }
+
+    .lefth-top {
+        height: 280px;
+    }
+
+    .lefth-top img {
+        border-radius: 0 0 0 0;
+    }
+}
